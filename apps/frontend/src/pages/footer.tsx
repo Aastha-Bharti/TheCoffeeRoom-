@@ -29,6 +29,9 @@ const Footer = () => {
             </div>
           </div>
         </div>
+        <div className='text-center w-full p-5 text-md'>
+            Created By Aastha Bharti
+        </div>
       </footer>
   )
 }
